@@ -1,12 +1,12 @@
 {
   "pack": {
     "description": "Перевод сплэшей, поэмы Энда и титров на русский язык!",
-    "pack_format": 103,
+    "pack_format": 104,
     "min_format": [
       87
     ],
     "max_format": [
-      103
+      104
     ]
   }
 }
